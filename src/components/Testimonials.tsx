@@ -10,7 +10,7 @@ export default function Testimonials({
   config,
 }: TestimonialsProps) {
   return (
-    <section className="bg-[#F8F6F2] py-[120px]">
+    <section className="bg-transparent py-[120px]">
       <div className="mx-auto max-w-[1280px] px-5 md:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -58,10 +58,6 @@ export default function Testimonials({
                   <h3 className="font-manrope text-[16px] font-semibold text-[#222222]">
                     {testimonial.name}
                   </h3>
-
-                  <p className="font-manrope text-[14px] text-[#888888]">
-                    Paciente
-                  </p>
                 </div>
               </div>
             </motion.article>

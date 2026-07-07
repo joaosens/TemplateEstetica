@@ -11,7 +11,7 @@ export default function FAQ({ config }: FAQProps) {
   const [open, setOpen] = useState<number | null>(0);
 
   return (
-    <section className="bg-[#F8F6F2] py-[120px]">
+    <section className="bg-transparent py-[120px]">
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}

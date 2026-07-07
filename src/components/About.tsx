@@ -40,7 +40,7 @@ const DIFFERENTIALS = [
 
 export default function About({ config }: AboutProps) {
   return (
-    <section className="bg-white py-[120px]">
+    <section className="bg-transparent py-[120px]">
       <div className="mx-auto grid max-w-[1280px] items-center gap-14 px-5 md:px-6 lg:grid-cols-[45%_55%] lg:gap-24 lg:px-8">
         <motion.div
           initial={{ opacity: 0, scale: 0.98 }}

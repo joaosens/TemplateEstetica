@@ -97,7 +97,7 @@ export default function BeforeAfter({
   config,
 }: BeforeAfterProps) {
   return (
-    <section className="bg-[#F8F6F2] py-[120px]">
+    <section className="bg-transparent py-[120px]">
       <div className="mx-auto max-w-[1280px] px-5 md:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -137,10 +137,6 @@ export default function BeforeAfter({
                 <h3 className="font-manrope text-[22px] font-semibold text-[#222222]">
                   {item.title}
                 </h3>
-
-                <p className="mt-3 font-manrope text-[16px] leading-[1.7] text-[#666666]">
-                  {item.description}
-                </p>
               </div>
             </motion.article>
           ))}

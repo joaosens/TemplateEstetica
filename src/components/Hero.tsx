@@ -12,14 +12,12 @@ export default function Hero({ hero, benefits }: HeroProps) {
   return (
     <section
       id="hero"
-      className="relative overflow-hidden bg-[#F8F6F2]"
+      className="relative overflow-hidden bg-transparent"
     >
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,255,255,0.96),rgba(248,246,242,1)_72%)]" />
-
       <div className="relative mx-auto grid min-h-[90vh] max-w-[1280px] items-center gap-16 px-5 py-[140px] md:px-6 lg:grid-cols-[58%_42%] lg:gap-24 lg:px-8">
         <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
           <motion.div
-            className="animate-fadeUp inline-flex items-center rounded-full border border-[#ECE7E1] bg-white px-4 py-2"
+            className="animate-fadeUp inline-flex items-center rounded-full border border-[#ECE7E1] bg-white/30 backdrop-blur-md px-4 py-2"
             style={
               {
                 "--duration": "0.7s",
@@ -28,10 +26,9 @@ export default function Hero({ hero, benefits }: HeroProps) {
             }
           >
             <span className="font-manrope text-[13px] font-medium uppercase tracking-[0.18em] text-[#7C8B74]">
-              ESTÉTICA AVANÇADA
+              {hero.badge}
             </span>
           </motion.div>
-
           <motion.h1
             className="animate-fadeUp mt-8 max-w-[12ch] font-['DM_Serif_Display'] text-[40px] leading-[1.05] tracking-[-0.03em] text-[#222222] md:text-[56px] lg:text-[68px]"
             style={
