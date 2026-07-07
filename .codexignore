@@ -1,0 +1,62 @@
+# Dependências Pesadas (NUNCA envie para a IA)
+node_modules/
+.npm/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Arquivos de Build e Produção
+dist/
+build/
+.next/
+out/
+
+# Logs de Erros e Sistema
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Configurações de IDEs e Editores
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Arquivos de Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos Locais de IA e Controle de Versão
+.git/
+.gitignore
+.codex/cache/
+
+# Cache e Configurações do Cursor e VS Code
+.cursor/
+.cursorrules
+.continue/
+.history/
+*.code-workspace
+
+# Cache de ferramentas de Lint e Compilação (OxLint/Vite)
+.oxlintcache
+.eslintcache
+.vite/
+.turbo/
+
+# Pastas de contexto locais da IA (Para o Codex CLI não ler em loop)
+.codex/skills/
+.agents/
+
+# Arquivos de dados de ambiente e chaves de API
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+

@@ -1,0 +1,35 @@
+/* src/index.css */
+@import "tailwindcss";
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeUp {
+  animation: fadeUp var(--duration, 0.7s) var(--delay, 0s) ease-out forwards;
+}
+@keyframes fadeImage {
+  from { opacity: 0; transform: scale(0.98); }
+  to   { opacity: 1; transform: scale(1); }
+}
+.animate-fadeImage {
+  animation: fadeScale 0.9s var(--delay, 0s) ease-out forwards;
+}
+
+@keyframes benefitsAnimation {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-benefitsAnimation {
+  animation: benefitsAnimation 0.7s ease-out forwards;
+}
+
+@keyframes bgSlide {
+  0%   { opacity: 0; transform: scale(1); }
+  10%  { opacity: 1; transform: scale(1); }
+  90%  { opacity: 1; transform: scale(1.05); }
+  100% { opacity: 0; transform: scale(1); }
+}
+.animate-bgSlide {
+  animation: bgSlide 40s linear infinite;
+}
