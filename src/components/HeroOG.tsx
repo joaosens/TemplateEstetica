@@ -4,9 +4,10 @@ import "../index.css";
 interface HeroOGProps {
   hero: SiteConfig["hero"];
   about: SiteConfig["about"];
+  seo: SiteConfig["seo"];
 }
 
-export default function HeroOG({ hero, about }: HeroOGProps) {
+export default function HeroOG({ hero, about, seo}: HeroOGProps) {
   return (
     <section className="relative h-[630px] w-[1200px] overflow-hidden bg-transparent">
       <div className="relative mx-auto grid h-full grid-cols-[55%_45%] items-center px-20">
@@ -37,7 +38,7 @@ export default function HeroOG({ hero, about }: HeroOGProps) {
 
           <img
             src={about.image}
-            alt={hero.professionalName}
+            alt={seo.author}
             decoding="async"
             fetchPriority="high"
             className="relative z-10 max-h-[560px] object-contain"

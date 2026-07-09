@@ -71,7 +71,8 @@ export interface SiteConfig {
 
   services: {
     title: string;
-
+    buttonText: string; 
+    
     items: Array<{
       title: string;
       description: string;
@@ -251,6 +252,7 @@ export const siteConfig: SiteConfig = {
 
   services: {
     title: "Tratamentos",
+    buttonText: "Agendar avaliação deste serviço?",
 
     items: [
       {
