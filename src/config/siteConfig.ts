@@ -20,11 +20,27 @@ export interface SiteConfig {
       name: string;
       phone: string;
       email: string;
-    }
+      priceRange: string;
+      logo: string;
+      openingHours: string[];
+    };
+    address: {
+      street: string;
+      city: string;
+      state: string;
+      postalCode: string;
+      country: string;
+    };
+    sameAs: string[];
     robots: {
       index: boolean;
       follow: boolean;
     };
+    branding: {
+      favicon: string;
+      appleTouchIcon: string;
+      themeColor: string;
+    }
   };
  
   hero: {
@@ -142,7 +158,7 @@ export const siteConfig: SiteConfig = {
     ],
     canonical: "https://www.draraquelfernandes.com.br",
   
-    ogImage: "/images/seo/og-image.webp",
+    ogImage: "/public/og-image.webp",
   
     locale: "pt_BR",
     siteName: "Clínica Dra. Raquel",
@@ -154,11 +170,34 @@ export const siteConfig: SiteConfig = {
       name: "Clínica Dra. Raquel Fernandes",
       phone: "+55 41 XXXXXXXX",
       email: "raquelfernandes@gmail.com",
+      priceRange: "$$",
+      logo: "/logo.webp",
+      openingHours: [
+        "Mo-Fr 08:00-18:00",
+        "Sa 08:00-12:00",
+      ],
     },
-
+    address: {
+      street: "",
+      city: "Curitiba",
+      state: "PR",
+      postalCode: "",
+      country: "BR",
+    },
+    sameAs: [
+      "https://instagram.com/xxxxx",
+      "https://facebook.com/xxxxx",
+    ],
     robots: {
       index: true,
       follow: true,
+    },
+    branding: {
+      favicon: "public/favicon.ico",
+  
+      appleTouchIcon: "public/apple-touch-icon.png",
+  
+      themeColor: "#F8F6F2",
     },
   },
 

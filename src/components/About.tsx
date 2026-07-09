@@ -52,6 +52,7 @@ export default function About({ config }: AboutProps) {
             src={config.image}
             alt={config.title}
             loading="lazy"
+            decoding="async"
             className="aspect-[4/5] w-full rounded-[28px] object-cover shadow-[0_20px_50px_rgba(0,0,0,.05)] transition duration-200 hover:scale-[1.01] hover:brightness-[1.03]"
           />
         </motion.div>

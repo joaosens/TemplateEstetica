@@ -35,6 +35,7 @@ export default function Services({ config }: ServicesProps) {
               <motion.a
                 key={service.title}
                 href={service.whatsappLink}
+                aria-label={config.buttonText}
                 target="_blank"
                 rel="noopener noreferrer"
                 initial={{ opacity: 0, y: 20 }}

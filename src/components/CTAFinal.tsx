@@ -54,6 +54,7 @@ export default function FinalCTA({
           <div className="flex flex-wrap items-center justify-center gap-15 font-manrope text-[15px] text-[#666666]">
             <a
               href={`tel:${config.contacts.phone}`}
+              aria-label={config.buttonPhone}
               className="flex items-center gap-2 transition-colors hover:text-[#7C8B74]"
             >
               <Phone size={16} />
@@ -62,6 +63,7 @@ export default function FinalCTA({
 
             <a
               href={config.contacts.instagram}
+              aria-label={config.buttonInstagram}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 transition-colors hover:text-[#7C8B74]"
@@ -72,6 +74,7 @@ export default function FinalCTA({
 
             <a
               href={`mailto:${config.contacts.email}`}
+              aria-label={config.buttonMail}
               className="flex items-center gap-2 transition-colors hover:text-[#7C8B74]"
             >
               <Mail size={16} />

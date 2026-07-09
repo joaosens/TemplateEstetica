@@ -49,6 +49,7 @@ function BeforeAfterSlider({ before, after }: SliderProps) {
         src={after.image}
         alt={after.alt}
         loading="lazy"
+        decoding="async"
         className="absolute inset-0 h-full w-full object-cover transition duration-200 hover:brightness-[1.03]"
       />
 
@@ -60,6 +61,7 @@ function BeforeAfterSlider({ before, after }: SliderProps) {
           src={before.image}
           alt={before.alt}
           loading="lazy"
+          decoding="async"
           className="h-full w-full object-cover transition duration-200 hover:brightness-[1.03]"
         />
       </div>
