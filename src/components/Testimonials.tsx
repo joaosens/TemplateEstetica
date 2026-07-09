@@ -17,14 +17,16 @@ export default function Testimonials({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7 }}
-          className="mx-auto max-w-3xl text-center"
+          className="mx-auto max-w-7xl text-center"
         >
-          <h2 className="font-['DM_Serif_Display'] text-[38px] font-normal text-[#222222] md:text-[52px]">
-            {config.title}
+          <h2 className="flex items-center justify-center gap-5 font-['DM_Serif_Display'] text-[38px] font-normal text-[#222222] md:text-[52px]">
+          <span className="h-px w-8 bg-[#C8A97E]/50" />
+          {config.title}
+          <span className="h-px w-8 bg-[#C8A97E]/50" />
           </h2>
         </motion.div>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-30 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {config.items.map((testimonial, index) => (
             <motion.article
               key={testimonial.name}
@@ -35,7 +37,7 @@ export default function Testimonials({
                 duration: 0.7,
                 delay: index * 0.1,
               }}
-              className="flex h-full flex-col rounded-3xl border border-[#ECE7E1] bg-white p-8 shadow-[0_12px_40px_rgba(0,0,0,0.03)] transition-all duration-200 ease-out hover:-translate-y-1 hover:border-[#DDD4CB] hover:shadow-[0_18px_50px_rgba(0,0,0,0.05)]"
+              className="flex h-full flex-col rounded-3xl p-8 border border-solid border-[rgba(255,255,255,.55)] bg-white/40 backdrop-blur-md shadow-[0_8px_24px_rgba(34, 28, 22,.045)] transition-all duration-200 ease-out hover:-translate-y-3 hover:border-[#DDD4CB] hover:shadow-[0_18px_50px_rgba(0,0,0,0.05)]"
             >
               <div className="flex gap-1">
                 {Array.from({ length: testimonial.rating }).map((_, i) => (

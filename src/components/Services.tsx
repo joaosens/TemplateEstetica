@@ -20,8 +20,10 @@ export default function Services({ config }: ServicesProps) {
           transition={{ duration: 0.7 }}
           className="mx-auto max-w-3xl text-center"
         >
-          <h2 className="font-['DM_Serif_Display'] text-[38px] leading-tight text-[#222222] md:text-[52px]">
-            {config.title}
+          <h2 className="flex items-center justify-center gap-5 font-['DM_Serif_Display'] text-[38px] leading-tight text-[#222222] md:text-[52px]">
+          <span className="h-px w-8 bg-[#C8A97E]/50" />
+          {config.title}
+          <span className="h-px w-8 bg-[#C8A97E]/50" />
           </h2>
         </motion.div>
 
@@ -44,7 +46,7 @@ export default function Services({ config }: ServicesProps) {
                 }}
                 onMouseEnter={() => setActive(index)}
                 onMouseLeave={() => setActive(null)}
-                className="group overflow-hidden rounded-[24px] border border-[#ECE7E1] bg-white p-8 shadow-[0_12px_40px_rgba(0,0,0,.03)] transition-all duration-200 ease-out hover:-translate-y-1 hover:border-[#DDD4CB] hover:shadow-[0_18px_50px_rgba(0,0,0,.05)]"
+                className="group overflow-hidden rounded-[24px] border border-solid border-[rgba(255,255,255,.55)] bg-white/40 backdrop-blur-md p-8 shadow-[0_8px_24px_rgba(34, 28, 22,.045)] transition-all duration-200 ease-out hover:shadow-[0_8px_24px_rgba(34,28,22,.045)]"
               >
                 <div className="flex items-center justify-between gap-6">
                   <h3 className="font-manrope text-[22px] font-semibold text-[#222222] md:text-[24px]">

@@ -106,8 +106,10 @@ export default function BeforeAfter({
           transition={{ duration: 0.7 }}
           className="mx-auto max-w-3xl text-center"
         >
-          <h2 className="font-['DM_Serif_Display'] text-[38px] font-normal text-[#222222] md:text-[52px]">
-            {config.title}
+          <h2 className="flex items-center justify-center gap-5 font-['DM_Serif_Display'] text-[38px] font-normal text-[#222222] md:text-[52px]">
+          <span className="h-px w-8 bg-[#C8A97E]/50" />
+          {config.title}
+          <span className="h-px w-8 bg-[#C8A97E]/50" />
           </h2>
 
           <p className="mt-5 font-manrope text-[16px] leading-[1.8] text-[#666666] md:text-[18px]">
@@ -126,7 +128,7 @@ export default function BeforeAfter({
                 duration: 0.7,
                 delay: index * 0.12,
               }}
-              className="overflow-hidden rounded-[28px] border border-[#ECE7E1] bg-white shadow-[0_16px_40px_rgba(0,0,0,.04)]"
+              className="overflow-hidden rounded-[28px] border border-solid border-[rgba(255,255,255,.55)] bg-white/40 backdrop-blur-md shadow-[0_8px_24px_rgba(34, 28, 22,.045)] "
             >
               <BeforeAfterSlider
                 before={item.before}

@@ -20,8 +20,10 @@ export default function FAQ({ config }: FAQProps) {
         className="mx-auto max-w-[900px] px-5 md:px-6 lg:px-8"
       >
         <div className="text-center">
-          <h2 className="font-['DM_Serif_Display'] text-[38px] font-normal text-[#222222] md:text-[52px]">
-            {config.title}
+          <h2 className="flex items-center justify-center gap-5 font-['DM_Serif_Display'] text-[38px] font-normal text-[#222222] md:text-[52px]">
+          <span className="h-px w-8 bg-[#C8A97E]/50" />
+          {config.title}
+          <span className="h-px w-8 bg-[#C8A97E]/50" />
           </h2>
         </div>
 
@@ -32,7 +34,7 @@ export default function FAQ({ config }: FAQProps) {
             return (
               <div
                 key={item.question}
-                className="overflow-hidden rounded-[20px] border border-[#ECE7E1] bg-white transition-all duration-200 hover:border-[#DDD4CB] hover:bg-[#FCFBFA]"
+                className="overflow-hidden rounded-[20px] border border-solid border-[rgba(255,255,255,.55)] bg-white/40 backdrop-blur-md transition-all duration-200 hover:bg-[#FCEAF6]"
               >
                 <button
                   type="button"

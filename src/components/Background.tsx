@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { motion, useScroll, useTransform } from "framer-motion";
 
 const transition = (duration: number) => ({
   duration,
@@ -8,8 +8,78 @@ const transition = (duration: number) => ({
 });
 
 export default function AppBackground() {
+  const { scrollYProgress } = useScroll();
+
+  const pageColor = useTransform(
+    scrollYProgress,
+    [0, 0.2, 0.4, 0.65, 0.85, 1],
+    [
+      "#F8F6F2", // Hero
+      "#FBF7F2", // Services
+      "#FCF8F3", // Before/After
+      "#FAF8F5", // About
+      "#F7F8F4", // FAQ
+      "#F3F7F1", // CTA
+    ]
+  );
+
+  const blob1 = useTransform(
+    scrollYProgress,
+    [0, 0.2, 0.4, 0.65, 0.85, 1],
+    [
+      "rgba(255,184,214,.55)",
+      "rgba(255,212,188,.52)",
+      "rgba(248,223,188,.48)",
+      "rgba(255,246,234,.45)",
+      "rgba(226,236,222,.45)",
+      "rgba(194,221,193,.46)",
+    ]
+  );
+
+  const blob2 = useTransform(
+    scrollYProgress,
+    [0, 0.2, 0.4, 0.65, 0.85, 1],
+    [
+      "rgba(245,205,220,.50)",
+      "rgba(255,225,205,.48)",
+      "rgba(250,234,205,.46)",
+      "rgba(255,248,242,.42)",
+      "rgba(232,239,228,.42)",
+      "rgba(206,229,205,.42)",
+    ]
+  );
+
+  const blob3 = useTransform(
+    scrollYProgress,
+    [0, 0.2, 0.4, 0.65, 0.85, 1],
+    [
+      "rgba(255,223,198,.48)",
+      "rgba(248,228,198,.46)",
+      "rgba(242,232,205,.44)",
+      "rgba(255,248,242,.40)",
+      "rgba(235,241,232,.40)",
+      "rgba(220,235,220,.40)",
+    ]
+  );
+
+  const blob4 = useTransform(
+    scrollYProgress,
+    [0, 0.2, 0.4, 0.65, 0.85, 1],
+    [
+      "rgba(255,248,242,.42)",
+      "rgba(255,245,236,.40)",
+      "rgba(250,244,232,.38)",
+      "rgba(252,249,244,.38)",
+      "rgba(239,245,236,.38)",
+      "rgba(228,241,227,.38)",
+    ]
+  );
+
   return (
-    <div className="pointer-events-none fixed inset-0 -z-50 overflow-hidden bg-[#F8F6F2]">
+    <motion.div
+      style={{ backgroundColor: pageColor }}
+      className="pointer-events-none fixed inset-0 -z-50 overflow-hidden"
+    >
       <div
         className="absolute inset-0"
         style={{
@@ -31,10 +101,10 @@ export default function AppBackground() {
             "58% 42% 55% 45% / 42% 58% 44% 56%",
           ],
         }}
-        transition={transition(52)}
+        transition={transition(30)}
         className="absolute -left-72 -top-52 h-[900px] w-[900px]"
         style={{
-          background: "rgba(255,184,214,.55)",
+          backgroundColor: blob1,
           filter: "blur(130px)",
         }}
       />
@@ -55,7 +125,7 @@ export default function AppBackground() {
         transition={transition(60)}
         className="absolute right-[-260px] top-[5%] h-[850px] w-[850px]"
         style={{
-          background: "rgba(245,205,220,.50)",
+          backgroundColor: blob2,
           filter: "blur(120px)",
         }}
       />
@@ -76,7 +146,7 @@ export default function AppBackground() {
         transition={transition(56)}
         className="absolute bottom-[-260px] left-[12%] h-[760px] w-[760px]"
         style={{
-          background: "rgba(255,223,198,.48)",
+          backgroundColor: blob3,
           filter: "blur(120px)",
         }}
       />
@@ -96,7 +166,7 @@ export default function AppBackground() {
         transition={transition(66)}
         className="absolute left-[35%] top-[35%] h-[520px] w-[520px]"
         style={{
-          background: "rgba(255,248,242,.42)",
+          backgroundColor: blob4,
           filter: "blur(95px)",
         }}
       />
@@ -110,6 +180,6 @@ export default function AppBackground() {
           mixBlendMode: "multiply",
         }}
       />
-    </div>
+    </motion.div>
   );
 }

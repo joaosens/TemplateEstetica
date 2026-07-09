@@ -60,7 +60,7 @@ export default function Hero({ hero, benefits }: HeroProps) {
           <motion.a
             href={hero.whatsappLink}
             aria-label={hero.ctaText}
-            className="animate-fadeUp mt-10 inline-flex h-[60px] items-center justify-center rounded-[18px] bg-[#7C8B74] px-10 font-manrope text-[17px] font-semibold text-white transition-all duration-200 ease-out hover:scale-[1.02] hover:brightness-105 hover:shadow-md active:scale-[0.98]"
+            className="animate-fadeUp mt-10 inline-flex h-[60px] items-center justify-center rounded-[18px] bg-[#7C8B74] px-10 font-manrope text-[17px] font-semibold text-white transition-all duration-200 ease-out hover:scale-[1.07] hover:brightness-105 hover:shadow-md active:scale-[0.98]"
             style={
               {
                 "--duration": "0.7s",
@@ -73,7 +73,7 @@ export default function Hero({ hero, benefits }: HeroProps) {
         </div>
 
         <motion.div
-          className="animate-fadeUp flex flex-col gap-4"
+          className="animate-benefitsAnimation flex flex-col gap-4"
           style={
             {
               "--duration": "0.7s",
@@ -91,7 +91,7 @@ export default function Hero({ hero, benefits }: HeroProps) {
             return (
               <article
                 key={item.title}
-                className="rounded-[24px] border border-[#ECE7E1] bg-white p-6 shadow-[0_12px_40px_rgba(0,0,0,0.03)] transition-all duration-200 ease-out hover:-translate-y-1 hover:border-[#DDD4CB] hover:shadow-[0_18px_50px_rgba(0,0,0,0.05)]"
+                className="rounded-[24px] border border-solid border-[rgba(236,228,220,.8)] p-6 shadow-[0_12px_40px_rgba(34,28,22,0.06),0_2px_10px_rgba(34,28,22,0.03)] transition-all duration-200 ease-out hover:-translate-y-2 hover:shadow-[0_18px_42px_rgba(34,28,22,0.08)]"
               >
                 <div className="flex items-start gap-5">
                   <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#F5F2ED]">

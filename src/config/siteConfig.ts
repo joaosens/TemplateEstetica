@@ -1,18 +1,40 @@
 export interface SiteConfig {
-  company: {
-    name: string;
-    segment: string;
-    city: string;
-  };
+  seo: {
+    title: string;
+    description: string;
 
+    keywords: string[];
+
+    canonical: string;
+
+    ogImage: string;
+
+    siteName: string;
+
+    locale: string;
+
+    author: string;
+
+    business: {
+      type: string;
+      name: string;
+      phone: string;
+      email: string;
+    }
+    robots: {
+      index: boolean;
+      follow: boolean;
+    };
+  };
+ 
   hero: {
     title: {
       normal: string;
       highlight: string;
       suffix: string;
-      badge: string;
     };
-
+    professionalName: string;
+    badge: string;
     subtitle: string;
 
     ctaText: string;
@@ -56,7 +78,6 @@ export interface SiteConfig {
   
     items: Array<{
       title: string;
-      description: string;
   
       before: {
         image: string;
@@ -95,14 +116,50 @@ export interface SiteConfig {
     description: string;
 
     buttonText: string;
+
+    contacts: {
+    phone: string;
+    instagram: string;
+    email: string;
+    };
   };
 }
 
 export const siteConfig: SiteConfig = {
-  company: {
-    name: "Clínica de Estética",
-    segment: "Estética",
-    city: "Sua Cidade",
+  seo: {
+    title: "Dra. Raquel Fernandes | Clínica de Estética Facial em Curitiba",
+    description:
+      "Procedimentos estéticos personalizados com foco em naturalidade, segurança e resultados elegantes. Agende sua avaliação.",
+    keywords: [
+      "clínica estética",
+      "estética facial",
+      "botox",
+      "preenchimento facial",
+      "bioestimuladores",
+      "skinbooster",
+      "harmonização facial",
+      "Curitiba",
+    ],
+    canonical: "https://www.draraquelfernandes.com.br",
+  
+    ogImage: "/images/seo/og-image.webp",
+  
+    locale: "pt_BR",
+    siteName: "Clínica Dra. Raquel",
+  
+    author: "Dra. Raquel",
+    
+    business: {
+      type: "MedicalBusiness",
+      name: "Clínica Dra. Raquel Fernandes",
+      phone: "+55 41 XXXXXXXX",
+      email: "raquelfernandes@gmail.com",
+    },
+
+    robots: {
+      index: true,
+      follow: true,
+    },
   },
 
   hero: {
@@ -110,9 +167,9 @@ export const siteConfig: SiteConfig = {
       normal: "Realce sua",
       highlight: "beleza",
       suffix: "com tratamentos personalizados.",
-      badge: "Estética Avançada",
     },
-
+    professionalName: "Raquel Fernandes",
+    badge: "Estética Avançada",
     subtitle:
       "Atendimento humanizado, tecnologia moderna e planos pensados para valorizar sua beleza natural com segurança.",
 
@@ -199,7 +256,6 @@ export const siteConfig: SiteConfig = {
     items: [
       {
         title: "Preenchimento Labial",
-        description: "Realce dos contornos faciais preservando a naturalidade.",
         before: {
           image: "assets/socialproof/Before-Labial.png",
           alt: "Foto de antes do procedimento",
@@ -211,7 +267,6 @@ export const siteConfig: SiteConfig = {
       },
       {
         title: "Botox",
-        description: "Suavização das linhas de expressão com aparência natural.",
         before: {
         image: "assets/socialproof/Before-Botox.png",
         alt: "Foto de antes do procedimento",
@@ -225,7 +280,7 @@ export const siteConfig: SiteConfig = {
   },
 
   testimonials: {
-    title: "Quem já confiou em nosso trabalho",
+    title: "Depoimentos",
 
     items: [
       {
@@ -264,11 +319,18 @@ export const siteConfig: SiteConfig = {
   },
 
   ctaFinal: {
-    title: "Agende sua avaliação.",
+    title: "Fale conosco!",
 
     description:
       "Descubra quais tratamentos são ideais para você e converse diretamente com nossa equipe.",
 
     buttonText: "Quero Agendar Minha Avaliação",
+
+    contacts: 
+      {
+      phone: "+55 41 9956-4187",
+      instagram: "https://instagram.com/clinica-estetica",
+      email: "raquelfernandes@gmail.com",
+    },
   },
 };

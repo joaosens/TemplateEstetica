@@ -1,92 +1,92 @@
 import { motion } from "framer-motion";
+import type { SiteConfig } from "../config/siteConfig";
+import { Phone, Mail } from "lucide-react";
+import { FaInstagram } from "react-icons/fa";
 
-const organicTransition = (duration: number) => ({
-  duration,
-  repeat: Infinity,
-  ease: "easeInOut",
-});
+interface FinalCTAProps {
+  config: SiteConfig["ctaFinal"];
+  hero: SiteConfig["hero"];
+}
 
-export default function AppBackground() {
+export default function FinalCTA({
+  config,
+  hero,
+}: FinalCTAProps) {
   return (
-    <div className="pointer-events-none fixed inset-0 -z-50 overflow-hidden bg-[#F8F6F2]">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(255,255,255,.95)_0%,rgba(250,245,242,.72)_34%,rgba(248,246,242,0)_78%)]" />
+    <section className="relative overflow-hidden bg-transparent py-[140px]">
 
-      <motion.div
-        animate={{
-          x: [0, 24, -18, 0],
-          y: [0, -18, 16, 0],
-          scale: [1, 1.03, 0.99, 1],
-          borderRadius: [
-            "60% 40% 54% 46% / 46% 56% 44% 54%",
-            "52% 48% 45% 55% / 54% 42% 58% 46%",
-            "64% 36% 58% 42% / 48% 60% 40% 52%",
-            "60% 40% 54% 46% / 46% 56% 44% 54%",
-          ],
-        }}
-        transition={organicTransition(68)}
-        className="absolute -left-72 -top-56 h-[980px] w-[980px] bg-[rgba(255,205,223,.42)] blur-[220px]"
-      />
+      <div className="relative mx-auto flex max-w-[900px] flex-col items-center px-5 text-center md:px-6 lg:px-8">
+        <motion.h2
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7 }}
+          className="font-['DM_Serif_Display'] text-[38px] leading-[1.1] text-[#222222] md:text-[52px]"
+        >
+          {config.title}
+        </motion.h2>
 
-      <motion.div
-        animate={{
-          x: [0, -30, 22, 0],
-          y: [0, 22, -18, 0],
-          scale: [1, 0.98, 1.025, 1],
-          borderRadius: [
-            "45% 55% 52% 48% / 54% 45% 55% 46%",
-            "58% 42% 46% 54% / 42% 58% 40% 60%",
-            "49% 51% 59% 41% / 61% 39% 54% 46%",
-            "45% 55% 52% 48% / 54% 45% 55% 46%",
-          ],
-        }}
-        transition={organicTransition(58)}
-        className="absolute right-[-260px] top-[8%] h-[860px] w-[860px] bg-[rgba(245,214,226,.34)] blur-[210px]"
-      />
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7, delay: 0.1 }}
+          className="mt-6 max-w-[620px] font-manrope text-[16px] leading-[1.8] text-[#666666] md:text-[18px]"
+        >
+          {config.description}
+        </motion.p>
 
-      <motion.div
-        animate={{
-          x: [0, 18, -24, 0],
-          y: [0, 14, -18, 0],
-          scale: [1, 1.02, 0.985, 1],
-          borderRadius: [
-            "55% 45% 42% 58% / 44% 56% 48% 52%",
-            "42% 58% 56% 44% / 52% 45% 55% 48%",
-            "60% 40% 48% 52% / 58% 42% 46% 54%",
-            "55% 45% 42% 58% / 44% 56% 48% 52%",
-          ],
-        }}
-        transition={organicTransition(72)}
-        className="absolute bottom-[-320px] left-[15%] h-[760px] w-[760px] bg-[rgba(255,236,225,.30)] blur-[200px]"
-      />
+        <motion.a
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7, delay: 0.2 }}
+          href={hero.whatsappLink}
+          aria-label={config.buttonText}
+          className="mt-9 flex h-[60px] w-full items-center justify-center rounded-[18px] bg-[#7C8B74] px-10 font-manrope text-[17px] font-semibold text-white transition-all duration-200 ease-out hover:scale-[1.07] hover:brightness-105 hover:shadow-md active:scale-[0.98] md:w-auto"
+        >
+          {config.buttonText}
+        </motion.a>
+      </div>
 
-      <motion.div
-        animate={{
-          x: [0, -14, 18, 0],
-          y: [0, -10, 12, 0],
-          scale: [1, 1.015, 1, 1],
-          borderRadius: [
-            "46% 54% 58% 42% / 56% 44% 52% 48%",
-            "57% 43% 48% 52% / 46% 58% 42% 54%",
-            "50% 50% 60% 40% / 60% 40% 45% 55%",
-            "46% 54% 58% 42% / 56% 44% 52% 48%",
-          ],
-        }}
-        transition={organicTransition(64)}
-        className="absolute left-[38%] top-[42%] h-[520px] w-[520px] bg-[rgba(255,255,255,.18)] blur-[180px]"
-      />
+      <footer className="relative mt-24 border-t border-[#E9E2D9] bg-transparent">
+        <div className="mx-auto flex max-w-[1280px] flex-col items-center gap-12 px-5 py-14 md:px-6 lg:px-8">
+          <div className="flex flex-wrap items-center justify-center gap-15 font-manrope text-[15px] text-[#666666]">
+            <a
+              href={`tel:${config.contacts.phone}`}
+              className="flex items-center gap-2 transition-colors hover:text-[#7C8B74]"
+            >
+              <Phone size={16} />
+              {config.contacts.phone}
+            </a>
 
-      <div
-        className="absolute inset-0 opacity-[0.035] mix-blend-multiply"
-        style={{
-          backgroundImage:
-            "radial-gradient(rgba(90,70,60,.16) .45px, transparent .45px)",
-          backgroundSize: "7px 7px",
-          maskImage:
-            "radial-gradient(circle at center, rgba(0,0,0,.9), rgba(0,0,0,.45))",
-          WebkitMaskImage:
-            "radial-gradient(circle at center, rgba(0,0,0,.9), rgba(0,0,0,.45))",
-        }}
-      />
-    </div>
+            <a
+              href={config.contacts.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 transition-colors hover:text-[#7C8B74]"
+            >
+              <FaInstagram size={16} />
+              Instagram
+            </a>
+
+            <a
+              href={`mailto:${config.contacts.email}`}
+              className="flex items-center gap-2 transition-colors hover:text-[#7C8B74]"
+            >
+              <Mail size={16} />
+              {config.contacts.email}
+            </a>
+          </div>
+
+          <div className="h-px w-full bg-[#ECE5DC]" />
+
+          <p className="text-center font-manrope text-[14px] text-[#8A8A8A]">
+            © {new Date().getFullYear()} {hero.professionalName}. Todos os
+            direitos reservados.
+          </p>
+        </div>
+      </footer>
+    </section>
   );
 }
