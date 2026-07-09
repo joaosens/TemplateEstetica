@@ -56,14 +56,14 @@ export default function PageHead({ config }: SEOProps) {
         rel="icon"
         type="image/png"
         sizes="32x32"
-        href="public/favicon-32x32.png"
+        href="/favicon-32x32.png"
       />
 
       <link
         rel="icon"
         type="image/png"
         sizes="16x16"
-        href="public/favicon-16x16.png"
+        href="/favicon-16x16.png"
       />
 
       <link
@@ -74,7 +74,7 @@ export default function PageHead({ config }: SEOProps) {
 
       <link
         rel="manifest"
-        href="public/site.webmanifest"
+        href="/site.webmanifest"
       />
 
       <meta name="theme-color" content={config.branding.themeColor}/>

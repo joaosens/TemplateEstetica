@@ -6,11 +6,13 @@ import { FaInstagram } from "react-icons/fa";
 interface FinalCTAProps {
   config: SiteConfig["ctaFinal"];
   hero: SiteConfig["hero"];
+  seo: SiteConfig["seo"];
 }
 
 export default function FinalCTA({
   config,
   hero,
+  seo
 }: FinalCTAProps) {
   return (
     <section className="relative overflow-hidden bg-transparent py-[140px]">
@@ -85,10 +87,19 @@ export default function FinalCTA({
           <div className="h-px w-full bg-[#ECE5DC]" />
 
           <p className="text-center font-manrope text-[14px] text-[#8A8A8A]">
-            © {new Date().getFullYear()} {hero.professionalName}. Todos os
+            © {new Date().getFullYear()} {seo.author}. Todos os
             direitos reservados.
           </p>
-        </div>
+          <div className="mt-4 flex items-center justify-center gap-1 text-[10px] font-manrope text-[#8A8A8A]">
+          <span>Designed & Developed by</span>
+          <a
+            href={config.developer}
+            aria-label={config.buttonDeveloper}
+            className="transition-colors hover:text-[#7C8B74]">
+            SENS STUDIO
+          </a>
+          </div>
+          </div>
       </footer>
     </section>
   );

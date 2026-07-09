@@ -40,7 +40,7 @@ export interface SiteConfig {
       favicon: string;
       appleTouchIcon: string;
       themeColor: string;
-    }
+    };
   };
  
   hero: {
@@ -49,7 +49,6 @@ export interface SiteConfig {
       highlight: string;
       suffix: string;
     };
-    professionalName: string;
     badge: string;
     subtitle: string;
 
@@ -82,10 +81,10 @@ export interface SiteConfig {
 
   about: {
     title: string;
-
     description: string;
 
     image: string;
+    alt: string;
   };
 
   beforeAfter: {
@@ -128,48 +127,53 @@ export interface SiteConfig {
 
   ctaFinal: {
     title: string;
-
     description: string;
 
     buttonText: string;
+    buttonPhone: string;
+    buttonInstagram: string;
+    buttonMail: string;
+    buttonDeveloper: string; 
 
     contacts: {
     phone: string;
     instagram: string;
     email: string;
     };
+
+    developer: string;
   };
 }
 
 export const siteConfig: SiteConfig = {
   seo: {
-    title: "Dra. Raquel Fernandes | Clínica de Estética Facial em Curitiba",
+    title: "Seu Nome Profissional | Sua Especialidade em Sua Cidade",
     description:
-      "Procedimentos estéticos personalizados com foco em naturalidade, segurança e resultados elegantes. Agende sua avaliação.",
+      "Landing Page premium para profissionais que desejam transmitir confiança, sofisticação e converter visitantes em novos pacientes.",
     keywords: [
-      "clínica estética",
+      "sua especialidade",
+      "procedimentos estéticos",
       "estética facial",
-      "botox",
-      "preenchimento facial",
-      "bioestimuladores",
-      "skinbooster",
-      "harmonização facial",
-      "Curitiba",
+      "sua cidade",
+      "clínica",
+      "tratamentos",
     ],
-    canonical: "https://www.draraquelfernandes.com.br",
-  
-    ogImage: "/public/og-image.webp",
-  
+
+    canonical: "https://www.seudominio.com.br",
+
+    ogImage: "/og-image.webp",
+
     locale: "pt_BR",
-    siteName: "Clínica Dra. Raquel",
-  
-    author: "Dra. Raquel",
-    
+
+    siteName: "Sua Clínica",
+
+    author: "Seu Nome",
+
     business: {
       type: "MedicalBusiness",
-      name: "Clínica Dra. Raquel Fernandes",
-      phone: "+55 41 XXXXXXXX",
-      email: "raquelfernandes@gmail.com",
+      name: "Sua Clínica",
+      phone: "+55 (00) 00000-0000",
+      email: "contato@seudominio.com.br",
       priceRange: "$$",
       logo: "/logo.webp",
       openingHours: [
@@ -177,26 +181,28 @@ export const siteConfig: SiteConfig = {
         "Sa 08:00-12:00",
       ],
     },
+
     address: {
-      street: "",
-      city: "Curitiba",
-      state: "PR",
-      postalCode: "",
+      street: "Sua Rua, 123",
+      city: "Sua Cidade",
+      state: "UF",
+      postalCode: "00000-000",
       country: "BR",
     },
+
     sameAs: [
-      "https://instagram.com/xxxxx",
-      "https://facebook.com/xxxxx",
+      "https://instagram.com/seuinstagram",
+      "https://facebook.com/suapagina",
     ],
+
     robots: {
       index: true,
       follow: true,
     },
+
     branding: {
-      favicon: "public/favicon.ico",
-  
-      appleTouchIcon: "public/apple-touch-icon.png",
-  
+      favicon: "/favicon.ico",
+      appleTouchIcon: "/apple-touch-icon.png",
       themeColor: "#F8F6F2",
     },
   },
@@ -207,17 +213,16 @@ export const siteConfig: SiteConfig = {
       highlight: "beleza",
       suffix: "com tratamentos personalizados.",
     },
-    professionalName: "Raquel Fernandes",
-    badge: "Estética Avançada",
+
+    badge: "Sua Especialidade",
+
     subtitle:
-      "Atendimento humanizado, tecnologia moderna e planos pensados para valorizar sua beleza natural com segurança.",
+      "Atendimento humanizado, tecnologia moderna e protocolos personalizados para valorizar sua beleza com segurança.",
 
     ctaText: "Agendar Avaliação",
 
-    whatsappLink: "https://wa.me/55XXXXXXXXXX",
-
-    },
-
+    whatsappLink: "https://wa.me/5500000000000",
+  },
 
   benefits: {
     title: "Um atendimento pensado para você",
@@ -246,73 +251,80 @@ export const siteConfig: SiteConfig = {
 
   services: {
     title: "Tratamentos",
-  
+
     items: [
       {
-        title: "Botox",
+        title: "Procedimento 01",
         description:
-          "Suavize linhas de expressão e previna o envelhecimento precoce com um tratamento que preserva sua naturalidade e mantém a leveza das suas expressões.",
+          "Descreva brevemente este procedimento e seus principais benefícios.",
         whatsappLink:
-          "https://wa.me/55XXXXXXXXXXX?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20o%20tratamento%20de%20Botox.",
+          "https://wa.me/5500000000000?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.",
       },
       {
-        title: "Preenchimento Facial",
+        title: "Procedimento 02",
         description:
-          "Realce seus traços, devolva volume e harmonize o rosto com um planejamento personalizado para resultados equilibrados e naturais.",
+          "Descreva brevemente este procedimento e seus principais benefícios.",
         whatsappLink:
-          "https://wa.me/55XXXXXXXXXXX?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20o%20tratamento%20de%20Preenchimento%20Facial.",
+          "https://wa.me/5500000000000?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.",
       },
       {
-        title: "Bioestimuladores de Colágeno",
+        title: "Procedimento 03",
         description:
-          "Estimule a produção natural de colágeno para recuperar firmeza, melhorar a textura da pele e conquistar um rejuvenescimento progressivo.",
+          "Descreva brevemente este procedimento e seus principais benefícios.",
         whatsappLink:
-          "https://wa.me/55XXXXXXXXXXX?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20o%20tratamento%20de%20Bioestimuladores%20de%20Col%C3%A1geno.",
+          "https://wa.me/5500000000000?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.",
       },
       {
-        title: "Skinbooster",
+        title: "Procedimento 04",
         description:
-          "Promova hidratação profunda, mais luminosidade e viço para a pele com um tratamento que melhora sua qualidade de dentro para fora.",
+          "Descreva brevemente este procedimento e seus principais benefícios.",
         whatsappLink:
-          "https://wa.me/55XXXXXXXXXXX?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20o%20tratamento%20de%20Skinbooster.",
+          "https://wa.me/5500000000000?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.",
       },
     ],
   },
 
   about: {
-    title: "Cuidar da sua autoestima vai além da estética.",
+    title: "Cuidar da autoestima vai além da estética.",
 
     description:
-      "Nosso compromisso é oferecer tratamentos personalizados, respeitando a individualidade de cada paciente.",
+      "Conte aqui a história do profissional, sua filosofia de atendimento e o compromisso com cada paciente.",
 
-    image: "assets/hero/Profissional-Estética-IA.png",
+    image: "assets/about/Professional_Pic.webp",
+    alt: "Foto da profissional"
   },
 
   beforeAfter: {
-    title: "Resultados Reais",
-    description: "Compare alguns dos resultados obtidos através de tratamentos personalizados.",
+    title: "Resultados",
+
+    description:
+      "Apresente comparativos reais dos tratamentos realizados.",
 
     items: [
       {
-        title: "Preenchimento Labial",
+        title: "Caso Clínico 01",
+
         before: {
-          image: "assets/socialproof/Before-Labial.png",
-          alt: "Foto de antes do procedimento",
+          image: "assets/socialproof/Before_1.webp",
+          alt: "Resultado antes do procedimento",
         },
+
         after: {
-          image: "assets/socialproof/After-Labial.png",
-          alt: "Foto de depois do procedimento",
+          image: "assets/socialproof/After_1.webp",
+          alt: "Resultado após o procedimento",
         },
       },
       {
-        title: "Botox",
+        title: "Caso Clínico 02",
+
         before: {
-        image: "assets/socialproof/Before-Botox.png",
-        alt: "Foto de antes do procedimento",
+          image: "assets/socialproof/Before_2.webp",
+          alt: "Resultado antes do procedimento",
         },
+
         after: {
-        image: "assets/socialproof/After-Botox.png",
-        alt: "Foto de depois do procedimento",
+          image: "assets/socialproof/After_2.webp",
+          alt: "Resultado após o procedimento",
         },
       },
     ],
@@ -323,18 +335,18 @@ export const siteConfig: SiteConfig = {
 
     items: [
       {
-        name: "Maria",
-        text: "Minha autoestima mudou completamente.",
+        name: "Nome da Paciente",
+        text: "Seu depoimento será exibido aqui.",
         rating: 5,
       },
       {
-        name: "Juliana",
-        text: "Atendimento impecável do começo ao fim.",
+        name: "Nome da Paciente",
+        text: "Seu depoimento será exibido aqui.",
         rating: 5,
       },
       {
-        name: "Fernanda",
-        text: "Resultado extremamente natural.",
+        name: "Nome da Paciente",
+        text: "Seu depoimento será exibido aqui.",
         rating: 5,
       },
     ],
@@ -345,31 +357,37 @@ export const siteConfig: SiteConfig = {
 
     items: [
       {
-        question: "Como faço para agendar?",
-        answer:
-          "Basta clicar no botão do WhatsApp e escolher o melhor horário.",
+        question: "Pergunta Frequente 01",
+        answer: "Resposta da pergunta frequente.",
       },
       {
-        question: "Os procedimentos são seguros?",
-        answer:
-          "Todos seguem protocolos modernos e são indicados conforme avaliação personalizada.",
+        question: "Pergunta Frequente 02",
+        answer: "Resposta da pergunta frequente.",
       },
+      {
+        question: "Pergunta Frequente 03",
+        answer: "Resposta da pergunta frequente."
+      }
     ],
   },
 
   ctaFinal: {
-    title: "Fale conosco!",
+    title: "Agende sua avaliação",
 
     description:
-      "Descubra quais tratamentos são ideais para você e converse diretamente com nossa equipe.",
+      "Entre em contato e descubra o tratamento ideal para você.",
 
-    buttonText: "Quero Agendar Minha Avaliação",
+    buttonText: "Agendar uma avaliação no WhatsApp.",
+    buttonPhone: "Clique para ligar para o telefone.",
+    buttonInstagram: "Clique para abrir o Instagram.",
+    buttonMail: "Clique para mandar um E-mail.",
+    buttonDeveloper: "Clique para acessar a página do Desenvolvedor do site.",
 
-    contacts: 
-      {
-      phone: "+55 41 9956-4187",
-      instagram: "https://instagram.com/clinica-estetica",
-      email: "raquelfernandes@gmail.com",
+    contacts: {
+      phone: "+55 (00) 00000-0000",
+      instagram: "https://instagram.com/seuinstagram",
+      email: "contato@seudominio.com.br",
     },
+    developer: "https://instagram.com/meuinstagram"
   },
 };

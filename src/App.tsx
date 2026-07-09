@@ -21,7 +21,7 @@ export default function App() {
       <About config={siteConfig.about} />
       <Testimonials config={siteConfig.testimonials} />
       <FAQ config={siteConfig.faq} />
-      <FinalCTA config={siteConfig.ctaFinal} hero={siteConfig.hero} />
+      <FinalCTA config={siteConfig.ctaFinal} hero={siteConfig.hero} seo={siteConfig.seo} />
     </>
   );
 }

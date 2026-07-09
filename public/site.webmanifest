@@ -1,6 +1,6 @@
 {
-  "name": "Raquel Fernandes",
-  "short_name": "Estética",
+  "name": "Nome do site",
+  "short_name": "Nome do atalho",
   "icons": [
     {
       "src": "/web-app-manifest-192x192.png",
